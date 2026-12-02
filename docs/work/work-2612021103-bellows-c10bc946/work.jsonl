@@ -1,0 +1,2 @@
+{"type":"status_changed","phase":"deploy_smoke","attempt":1,"to":"implementation"}
+{"type":"phase_done","phase":"deploy_smoke","attempt":1}
